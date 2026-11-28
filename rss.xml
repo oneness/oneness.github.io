@@ -108,9 +108,8 @@ semantic search over code and OneLoop sessions.
 I now use OneSearch with skills to get oriented in unfamiliar
 codebases. It helps me and my coding agent find relevant code and
 session history quickly, so I can build a useful mental model with
-less searching around and less wasted effort. OneSearch is still a
-private project, but I have published a binary distribution for people
-who want to try it<sup><a id="fnr.onesearch" class="footref" href="#fn.onesearch" role="doc-backlink">2</a></sup>.
+less searching around and less wasted effort. OneSearch is open source, and
+binary releases are published for people who want to try it<sup><a id="fnr.onesearch" class="footref" href="#fn.onesearch" role="doc-backlink">2</a></sup>.
 </p>
 </div>
 </div>
@@ -161,8 +160,8 @@ OneLoop source repository:
 </p></div></div>
 
 <div class="footdef"><sup><a id="fn.onesearch" class="footnum" href="#fnr.onesearch" role="doc-backlink">2</a></sup> <div class="footpara" role="doc-footnote"><p class="footpara">
-OneSearch binary distribution:
-<a href="https://github.com/oneness/OneSearch-dist">github.com/oneness/OneSearch-dist</a>.
+OneSearch source and releases:
+<a href="https://github.com/oneness/OneSearch">github.com/oneness/OneSearch</a>.
 </p></div></div>
 
 

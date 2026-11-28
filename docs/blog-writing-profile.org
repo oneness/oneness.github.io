@@ -96,7 +96,7 @@ This section tracks potential blog posts. Update as ideas evolve.
      - Codex support integrates its subscription workflow with native tool calls and OneLoop's loop/session model; OpenRouter and other API providers leave the agent choice open.
      - Where a subscription expects its own agent, external commands for Claude Code and Antigravity can ask about the current conversation, request critique focused on an aspect, or run a fresh one-shot question.
      - Owning the agent avoids being locked to another product's release schedule, feature set, assumptions, and terminal- or IDE-centric interface.
-     - Owning OneLoop from early on means session and interaction data has accumulated over time; that record enabled analysis of what makes agent use effective and motivated OneSearch, which provides lexical and semantic search over code and OneLoop sessions. The OneSearch project is private, but a public binary release is available in the OneSearch-dist repository.
+     - Owning OneLoop from early on means session and interaction data has accumulated over time; that record enabled analysis of what makes agent use effective and motivated OneSearch, which provides lexical and semantic search over code and OneLoop sessions. OneSearch is public, with source and binary releases at github.com/oneness/OneSearch.
      - Owning and instrumenting the agent can create a feedback loop: real usage leaves a trail that can be analyzed, leading to tools and improvements grounded in experience.
    - Related posts:
      - [[https://www.birkey.co/2026-04-19-why-i-love-pi.html][Why I Love Agent Pi]]
