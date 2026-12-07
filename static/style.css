@@ -272,3 +272,92 @@ blockquote div {
     page-break-inside: avoid;
   }
 }
+
+/* Projects page */
+
+.projects {
+  display: flex;
+  flex-direction: column;
+  gap: 2ch;
+  margin-top: 2ch;
+}
+
+.project {
+  display: flex;
+  align-items: flex-start;
+  gap: 2ch;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 2ch 2.5ch;
+}
+
+.project:hover {
+  border-color: #c9c2b6;
+}
+
+.icon-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.project-icon {
+  flex: 0 0 auto;
+  display: block;
+  width: 56px;
+  height: 56px;
+}
+
+.project-body {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.project-name {
+  font-size: 1.15em;
+  font-weight: bold;
+}
+
+.project-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1ch;
+  margin-bottom: 0.6ch;
+}
+
+.project-source {
+  flex: 0 0 auto;
+  color: #5f5a52;
+  text-decoration: none;
+}
+
+.project-source .icon {
+  display: block;
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
+.project-source:hover,
+.project-source:focus {
+  color: #000;
+}
+
+.project-why,
+.project-summary {
+  text-align: left;
+  margin-bottom: 1ch;
+}
+
+.project-summary {
+  color: #5f5a52;
+}
+
+@media all and (max-width: 32rem) {
+  .project {
+    flex-direction: column;
+    gap: 1ch;
+  }
+}
